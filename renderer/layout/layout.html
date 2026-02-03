@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>SEGELI | Panel Principal</title>
+  <link rel="stylesheet" href="./layout.css">
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <h2>SEGELI</h2>
+      <ul>
+        <li><button onclick="loadView('home')">🏠 Home</button></li>
+        <li><button onclick="loadView('inventario')">📦 Inventario</button></li>
+        <li><button onclick="loadView('recepcion')">📥 Recepción</button></li>
+        <li><button onclick="loadView('ventas')">💰 Ventas</button></li>
+        <li><button onclick="loadView('reportes')">📊 Reportes</button></li>
+        <li><button onclick="loadView('gUser')">👤 Gestión de usuarios</button></li>
+      </ul>
+    </aside>
+
+    <main id="content"></main>
+  </div>
+
+  <script type="module" src="./layout.js"></script>
+</body>
+</html>
